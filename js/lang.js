@@ -34,13 +34,18 @@ const LANGS = {
 function setSliderLabel(labelId, dispId, text) {
     document.getElementById(labelId).replaceChildren(text + ' ', document.getElementById(dispId));
 }
+// The drop zone hint is replaced by the image size once an image is loaded.
+function setTextIfPresent(id, text) {
+    const el = document.getElementById(id);
+    if (el) el.textContent = text;
+}
 function setLangUI(lang) {
     setSliderLabel('label-thresh', 'disp-thresh', LANGS[lang].thresh);
     setSliderLabel('label-stroke', 'disp-stroke', LANGS[lang].stroke);
     setSliderLabel('label-glow', 'disp-glow', LANGS[lang].glow);
     document.getElementById('label-color').textContent = LANGS[lang].color;
-    document.getElementById('drop-text-main').textContent = LANGS[lang].dropMain;
-    document.getElementById('drop-text-sub').textContent = LANGS[lang].dropSub;
+    setTextIfPresent('drop-text-main', LANGS[lang].dropMain);
+    setTextIfPresent('drop-text-sub', LANGS[lang].dropSub);
     document.getElementById('btn-download').textContent = LANGS[lang].export;
     document.getElementById('lang-switcher').setAttribute('aria-label', LANGS[lang].language);
 }
