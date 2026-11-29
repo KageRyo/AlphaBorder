@@ -11,7 +11,7 @@
     <div class="header">
         <h2>AlphaBorderJS</h2>
         <div class="lang-switcher-wrap">
-            <select id="lang-switcher" class="lang-switcher">
+            <select id="lang-switcher" class="lang-switcher" aria-label="語言">
                 <option value="zh-TW">正體中文</option>
                 <option value="en">English</option>
                 <option value="ja">日本語</option>
@@ -22,24 +22,24 @@
     <div class="workspace">
         <div class="config-panel">
             <div class="control-group">
-                <label id="label-thresh">亮度閾值 (RGB最大值) <span id="disp-thresh" class="value-disp">40</span></label>
+                <label id="label-thresh" for="param-threshold">亮度閾值 (RGB最大值) <span id="disp-thresh" class="value-disp">40</span></label>
                 <input type="range" id="param-threshold" min="0" max="100" value="40">
             </div>
 
             <div style="border-bottom: 1px solid var(--border); margin: 5px 0;"></div>
 
             <div class="control-group">
-                <label id="label-stroke">外框寬度 (像素) <span id="disp-stroke" class="value-disp">4</span></label>
+                <label id="label-stroke" for="param-stroke">外框寬度 (像素) <span id="disp-stroke" class="value-disp">4</span></label>
                 <input type="range" id="param-stroke" min="0" max="20" value="4">
             </div>
 
             <div class="control-group">
-                <label id="label-glow">發光半徑 (像素) <span id="disp-glow" class="value-disp">15</span></label>
+                <label id="label-glow" for="param-glow">發光半徑 (像素) <span id="disp-glow" class="value-disp">15</span></label>
                 <input type="range" id="param-glow" min="0" max="60" value="15">
             </div>
 
             <div class="control-group">
-                <label id="label-color">發光顏色</label>
+                <label id="label-color" for="param-color">發光顏色</label>
                 <input type="color" id="param-color" value="#ffffff">
             </div>
 

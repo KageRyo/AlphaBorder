@@ -7,6 +7,7 @@ const LANGS = {
         dropMain: '【拖曳圖片到此】',
         dropSub: '亮度去背來源（目前支援黑色背景）',
         export: '匯出 PNG',
+        language: '語言',
     },
     'en': {
         thresh: 'Luma Threshold (RGB Max)',
@@ -16,6 +17,7 @@ const LANGS = {
         dropMain: '[ DRAG IMAGE HERE ]',
         dropSub: 'Luma Keying Source (Black BG)',
         export: 'EXPORT PNG',
+        language: 'Language',
     },
     'ja': {
         thresh: '輝度しきい値 (RGB最大値)',
@@ -25,6 +27,7 @@ const LANGS = {
         dropMain: '[ ここに画像をドラッグ ]',
         dropSub: '輝度キーイングソース（黒背景対応）',
         export: 'PNGをエクスポート',
+        language: '言語',
     }
 };
 function setLangUI(lang) {
@@ -35,6 +38,7 @@ function setLangUI(lang) {
     document.getElementById('drop-text-main').textContent = LANGS[lang].dropMain;
     document.getElementById('drop-text-sub').textContent = LANGS[lang].dropSub;
     document.getElementById('btn-download').textContent = LANGS[lang].export;
+    document.getElementById('lang-switcher').setAttribute('aria-label', LANGS[lang].language);
 }
 document.addEventListener('DOMContentLoaded', function() {
     const langSwitcher = document.getElementById('lang-switcher');
