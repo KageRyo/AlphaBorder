@@ -40,7 +40,6 @@ document.addEventListener('DOMContentLoaded', function() {
             srcImage = new Image();
             srcImage.onload = () => {
                 render();
-                updateZoomUI();
                 UI.dropZone.innerHTML = `Loaded: ${srcImage.width}x${srcImage.height}`;
             };
             srcImage.src = e.target.result;
