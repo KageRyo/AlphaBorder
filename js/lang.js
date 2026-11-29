@@ -30,10 +30,14 @@ const LANGS = {
         language: '言語',
     }
 };
+// Keep the existing value span so app.js's cached references stay attached to the page.
+function setSliderLabel(labelId, dispId, text) {
+    document.getElementById(labelId).replaceChildren(text + ' ', document.getElementById(dispId));
+}
 function setLangUI(lang) {
-    document.getElementById('label-thresh').innerHTML = LANGS[lang].thresh + ' <span id="disp-thresh" class="value-disp">' + document.getElementById('disp-thresh').textContent + '</span>';
-    document.getElementById('label-stroke').innerHTML = LANGS[lang].stroke + ' <span id="disp-stroke" class="value-disp">' + document.getElementById('disp-stroke').textContent + '</span>';
-    document.getElementById('label-glow').innerHTML = LANGS[lang].glow + ' <span id="disp-glow" class="value-disp">' + document.getElementById('disp-glow').textContent + '</span>';
+    setSliderLabel('label-thresh', 'disp-thresh', LANGS[lang].thresh);
+    setSliderLabel('label-stroke', 'disp-stroke', LANGS[lang].stroke);
+    setSliderLabel('label-glow', 'disp-glow', LANGS[lang].glow);
     document.getElementById('label-color').textContent = LANGS[lang].color;
     document.getElementById('drop-text-main').textContent = LANGS[lang].dropMain;
     document.getElementById('drop-text-sub').textContent = LANGS[lang].dropSub;
