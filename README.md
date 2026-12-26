@@ -1,6 +1,6 @@
 # AlphaBorder
 
-[AlphaBorder](https://kageryo.github.io/AlphaBorder/) is a simple web tool for generating luma key transparency and glowing stroke effects on images with a black background. Just drag and drop your image, adjust the sliders, and export the result as a PNG.
+[AlphaBorder](https://kageryo.github.io/AlphaBorder/) removes the black background from an image with a luma key and adds a glowing stroke. Drag and drop an image, adjust the sliders, and export a PNG.
 
 ![Before: a rocket and stars on a solid black background. After: the same artwork exported from AlphaBorder with a transparent background, a dark outline, and a cyan glow](docs/images/before-after.png)
 
@@ -10,7 +10,7 @@
 - Custom glow color
 - Live preview
 - Export as PNG with extra padding for glow and stroke effects
-- All UI support Mandarin, English, Japanese
+- Interface in Mandarin, English, and Japanese
 
 ## Usage
 1. Open `index.html` in your browser (use a local server for best results).
